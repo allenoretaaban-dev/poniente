@@ -15,15 +15,15 @@
 
 <nav class="navbar navbar-expand-lg navbar-marram fixed-top">
   <div class="container">
-    <a class="navbar-brand" href="index.html">Poniente <span>Springs</span></a>
+    <a class="navbar-brand" href="#home">Poniente Springs <span>Nature Resort</span></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse justify-content-end" id="nav">
       <ul class="navbar-nav align-items-lg-center">
         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="rooms.html">Pools &amp; Cottages</a></li>
         <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="rooms.html">Pools &amp; Cottages</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
         <li class="nav-item ms-lg-3"><a class="btn btn-brass" href="contact.html#reserve">Book a Visit</a></li>
       </ul>
@@ -32,37 +32,57 @@
 </nav>
 
 <!-- ===== PAGE HERO ===== -->
-<header class="bg-basalt" style="padding:9rem 0 4rem;">
-  <div class="container">
-    <p class="eyebrow mb-3" style="color:var(--sea)">About Poniente Springs</p>
-    <h1 style="color:var(--foam); font-size:clamp(2.2rem,4.5vw,3.6rem); max-width:38rem;">A woodland spring sanctuary, <em>preserved by nature.</em></h1>
+<header class="hero bg-basalt" style="padding:0px 0px 10px; min-height:60vh;">
+  <div class="hero-art" style="background-image:url('images/bridge2.gif'); height:100%;"></div>
+  <div class="container hero-content" style="top: 60px">
+    <!-- <p class="eyebrow mb-3" style="color:var(--sea)">About Poniente Springs Nature Resort</p> -->
+      <div style="background: rgba(0, 0, 0, 0.45); padding: 20px 5px 25px 30px" class="mb-5">
+        <h1 class="mb-0"><div class="font-display-top">A Nature Escape, </div><em>with a Purpose<em></h1></em>
+      </div>
   </div>
 </header>
+
+<!-- <header class="hero" id="about">
+  <div class="hero-art" style="background-image:url('images/bridge2.gif');"></div>
+  <div class="container hero-content">
+    <div class="row">
+      <div class="col-lg-12">
+        <div style="background: rgba(0, 0, 0, 0.45); padding: 20px 5px 25px 30px" class="mb-5">
+          <h1 class="mb-5"><div class="font-display-top">A Nature Escape, </div><em>with a Purpose<em></h1>
+        </div>
+      </div>
+    </div>
+  </div>
+</header> -->
 
 <!-- ===== STORY ===== -->
 <section class="section">
   <div class="container">
     <div class="row g-5 align-items-center mb-5">
       <div class="col-lg-6 reveal">
-        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80" alt="Natural spring pools at Poniente Springs" class="img-fluid rounded" />
+        <video id="aboutVideo" class="w-100 rounded rect-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80">
+          <source src="videos/video2.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
       </div>
       <div class="col-lg-6 reveal">
-        <p class="eyebrow mb-3">Our Roots</p>
-        <h2 class="h3 mb-3">Nurtured by natural cold springs</h2>
-        <p style="color:var(--ink-soft)">Poniente Springs began as a hidden natural haven in Brgy. Pangil, Amadeo—a town celebrated for its cool highland climate, coffee farms, and pure groundwater rivers. fed by natural underground currents, the waters flow continually through clean stone basins without heavy commercial chemicals.</p>
-        <p style="color:var(--ink-soft)">What started as a quiet local retreat slowly grew into a beloved resort destination, thoughtfully developed so as to preserve the surrounding forest, mature trees, and natural topography.</p>
+        <!-- <p class="eyebrow mb-3">Our Roots</p> -->
+        <!-- <h2 class="h3 mb-3">A Nature Escape with a Purpose</h2> -->
+        <p style="color:var(--ink-soft)">Poniente Springs Nature Resort was created with a simple vision: to provide a peaceful destination where people can relax, refresh, and reconnect with nature.</p>
+        <p style="color:var(--ink-soft)">Located in the beautiful surroundings of Amadeo, Cavite, our resort offers guests an opportunity to experience the refreshing beauty of spring water and the calming atmosphere of nature.</p>
+        <p style="color:var(--ink-soft)">We believe that meaningful experiences do not always require grand adventures. Sometimes, the most memorable moments happen when we take a break, share a meal, enjoy a refreshing swim, or simply spend time with the people we love.</p>
       </div>
     </div>
 
     <div class="row g-5 align-items-center flex-lg-row-reverse">
       <div class="col-lg-6 reveal">
-        <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=800&q=80" alt="Outdoor camping grounds and trees" class="img-fluid rounded" />
+        <img src="images/bridge1.gif" alt="Outdoor camping grounds and trees" class="img-fluid rounded" style="width: 100%; height: 400px; object-fit: cover; object-position: center 90%;"/>
       </div>
       <div class="col-lg-6 reveal">
-        <p class="eyebrow mb-3">Today</p>
-        <h2 class="h3 mb-3">A home for campers &amp; nature lovers</h2>
-        <p style="color:var(--ink-soft)">Over the years, we expanded our grounds to accommodate car camping, tent pitch spots, open-air picnic cottages, and family-friendly spring pools. We maintain a simple philosophy: keep the resort rustic, uncluttered, and connected to the outdoors.</p>
-        <p style="color:var(--ink-soft)">Whether you are dipping into the refreshing pools on a warm afternoon or setting up camp under the starry Cavite night sky, Poniente Springs offers an authentic escape back to simplicity.</p>
+        <!-- <p class="eyebrow mb-3">Vision and Mission</p> -->
+        <!-- <h2 class="h3 mb-3">Our Vision</h2> -->
+        <p style="color:var(--ink-soft)">Our mission is to create a welcoming environment where every visit becomes an opportunity to enjoy life at a slower, more meaningful pace.</p>
+        <p style="color:var(--ink-soft)">One of the unique features of Poniente is its natural mineral spring water. Some visitors share their personal experiences of its refreshing and therapeutic qualities.</p>
       </div>
     </div>
   </div>
@@ -173,5 +193,17 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
 <script src="js/script.js"></script>
+<script>
+  const aboutVideo = document.getElementById("aboutVideo");
+  if (aboutVideo) {
+    aboutVideo.play().catch(() => {});
+    const enableAudio = () => {
+      aboutVideo.muted = false;
+      aboutVideo.play().catch(() => {});
+    };
+    document.addEventListener("click", enableAudio, { once: true });
+    document.addEventListener("touchstart", enableAudio, { once: true });
+  }
+</script>
 </body>
 </html>

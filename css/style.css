@@ -11,13 +11,16 @@
   --foam-dim:    #E8E0D2;   /* slightly deeper foam for cards */
   --sea:         #7FA69B;   /* sea-glass green accent */
   --sea-deep:    #4C7A6E;
-  --brass:       #C08A3E;   /* warm accent, CTAs, rules */
-  --brass-light: #D9A75C;
+  --brass:       #9fc5e8;   /* warm accent, CTAs, rules */
+  --brass-light: #cfe2f3;
   --ink:         #16211F;   /* body text on light */
   --ink-soft:    #4A5957;
+  --orange:      #C08A3E;
+  --orange-light:#D9A75C;
   --line:        rgba(15,27,27,0.12);
 
   --font-display: 'Fraunces', Georgia, serif;
+  --font-display-top: 'Lato', sans-serif;
   --font-body: 'Manrope', -apple-system, sans-serif;
   --font-mono: 'IBM Plex Mono', monospace;
 
@@ -34,6 +37,12 @@ body{
   font-size:17px;
   line-height:1.65;
   -webkit-font-smoothing:antialiased;
+}
+
+.font-display-top {
+  font-family:var(--font-display-top);
+  font-weight:500;
+  font-size: clamp(2.8rem, 6.5vw, 5.0rem);
 }
 
 h1,h2,h3,h4,.display{
@@ -54,7 +63,7 @@ em, .accent-italic{
   font-size:0.75rem;
   letter-spacing:0.18em;
   text-transform:uppercase;
-  color:var(--brass);
+  color:var(--orange);
 }
 
 .text-sea{ color:var(--sea-deep) !important; }
@@ -216,7 +225,10 @@ a{ color:inherit; text-decoration:none; }
   inset:0;
   z-index:1;
   pointer-events:none;
-  background:linear-gradient(90deg,rgba(15,27,27,0.78) 0%,rgba(15,27,27,0.56) 48%,rgba(15,27,27,0.14) 100%),linear-gradient(0deg,rgba(15,27,27,0.28),transparent 68%);
+  /*background:*/
+    /*linear-gradient(90deg, rgba(15,27,27,0.7) 10%, rgba(15,27,27,0) 100%, rgba(15,27,27,0) 70%),*/
+    /*linear-gradient(0deg,rgba(15,27,27,0.28),transparent 0%);*/
+  /*background:linear-gradient(90deg,rgba(15, 27, 27, 0.25) 0%, rgba(15, 27, 27, 0.56) 98%, rgba(15, 27, 27, 0.04) 100%),linear-gradient(0deg, rgba(15, 27, 27, 0.08), transparent 68%);*/
 }
 .hero-content{ position:relative; z-index:2; }
 .hero h1{
@@ -225,9 +237,15 @@ a{ color:inherit; text-decoration:none; }
   line-height:1.02;
 }
 .hero .lede{
-  color:rgba(244,239,230,0.8);
-  font-size:1.15rem;
-  max-width:36rem;
+  color:rgba(244,239,230, 1);
+  font-size:1.7rem;
+  max-width:70rem;
+}
+
+.rect-video {
+  aspect-ratio: 9 / 6; /* Rectangle shape; use 4 / 3 for a taller rectangle */
+  object-fit: cover;    /* Crops excess edges instead of stretching */
+  display: block;
 }
 
 /* ---------- Section rhythm ---------- */

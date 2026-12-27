@@ -387,4 +387,6 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, input:focus-visible, 
   .journal-hero h1{ font-size:2.6rem; }
   .tide-strip .tide-item{ border-right:none; border-bottom:1px solid rgba(244,239,230,0.12); }
   .tide-strip .tide-item:last-child{ border-bottom:none; }
+  .hero-greetings { margin-top:20px; }
+  .hero-greetings-bottom-buttons { margin-bottom:20px }
 }
